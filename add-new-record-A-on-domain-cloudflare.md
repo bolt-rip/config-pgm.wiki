@@ -1,0 +1,1 @@
+cfcli -e email@address.com -k fillmewithapiKey -t A add fillme 9.9.9.9 -d bolt.rip
