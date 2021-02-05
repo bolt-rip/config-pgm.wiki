@@ -19,5 +19,5 @@ In `~/.m2/settings`:
 Then
 
 ```
-mvn deploy:deploy-file -DgroupId=me.pablete1234 -DartifactId=bacperms -Dversion=1.2 -Dfile=./BAC-permission-1.x-SNAPSHOT.jar -DrepositoryId=bolt-private -Durl=https://repo.repsy.io/mvn/boltrip/private
+mvn deploy:deploy-file -DgroupId=me.example -DartifactId=yourpluginname -Dversion=1.2 -Dfile=./YOUR-Plugin-1.x-SNAPSHOT.jar -DrepositoryId=bolt-private -Durl=https://repo.repsy.io/mvn/boltrip/private
 ```
